@@ -1,0 +1,173 @@
+body {
+  padding: 0;
+  margin: 0;
+  background: #f2f6e9;
+}
+
+/* navigation bar */
+.navbar {
+  background:#4fc48d;
+}
+
+.nav-link,
+.navbar-brand {
+  color: #fff;
+  cursor: pointer;
+}
+
+.nav-icon {
+  width: 24px;        
+  height: auto;
+  transition: 0.3s ease-in-out;
+  margin-right: 1em !important;
+}
+
+.nav-icon:hover {
+  filter: brightness(0) invert(0); 
+}
+
+.navbar-collapse {
+  justify-content: flex-end;
+}
+
+.title {
+  color: white;
+}
+
+/* header */
+
+.header {
+  background-image: url('../assets/background 1.gif');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  min-height: 100%;
+  min-width: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.description {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.description h1 {
+  color: #4fc48d;
+  font-weight: bold;
+  font-family: "Mynerve", cursive;
+  font-size: 100px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.description p {
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.description button {
+  margin-top: 16px;
+  background:#4fc48d;
+  border-radius: 4px;
+  color:#fff;
+} 
+
+.description button:hover {
+  border:1px solid #fff;
+  background:#fff;
+  color:#437a27;
+}
+
+#target-section {
+  position: relative;
+  top: -70px;
+}
+
+.features {
+  margin: 4em auto;
+  padding: 1em;
+  position: relative;
+}
+
+.feature-title {
+  color: #333;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: #333;
+  font-size: 2.5em;
+  font-weight: bolder;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.features img {
+  -webkit-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+  -moz-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+  margin-bottom: 16px;
+}
+
+.row {
+  margin-top: 2em;
+}
+
+.blockquote {
+  margin-top: 2em;
+}
+
+.page-footer {
+  background-color: #222;
+  color: #ccc;
+  padding: 60px 0 30px;
+} 
+
+.footer-copyright {
+  color: #666;
+  padding: 40px 0;
+}
+
+@media (max-width: 575.98px) {
+  .description {
+    left: 0;
+    padding: 0 15px;
+    position: absolute;
+    top: 30%;
+    transform: none;
+    text-align: center;
+  }
+
+  .description h1 {
+    font-size: 4em;
+  }
+
+  .description p {
+    font-size: 1.2rem;
+  }
+
+  .features {
+    margin: 0;
+  }
+
+  .row {
+    margin-top: 0em;
+  }
+
+  .section-title {
+    margin-top: 1rem;
+  }
+}
